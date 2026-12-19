@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог одежды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Каталог одежды</h1>
+        <label>Категория:</label>
+        <select id="category">
+            <option value="Все категории">Все категории</option>
+            <option value="Верхняя одежда">Верхняя одежда</option>
+            <option value="Одежда">Одежда</option>
+            <option value="Обувь">Обувь</option>
+            <option value="Аксессуары">Аксессуары</option>
+        </select>
+        <label>
+            <input type="checkbox" id="availableOnly">
+            Только в наличии
+        </label>
+        <table id="equipmentList"></table>
+        <button id="showNames">Показать названия</button>
+        <p id="namesResult"></p>
+        <hr>
+        <h2>Поиск по артикулу</h2>
+        <input type="text" id="code" placeholder="Введите артикул">
+        <button id="findButton">Найти</button>
+        <p id="searchResult"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

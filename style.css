@@ -1,0 +1,58 @@
+body {
+    background-color: #f3effa;
+    font-family: Arial;
+    color: #443653;
+}
+
+.container {
+    width: 85%;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+}
+
+h1,
+h2 {
+    color: #80619f;
+}
+
+select,
+input {
+    padding: 7px;
+    margin: 5px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5dcef;
+}
+
+button {
+    padding: 7px 12px;
+    background-color: #e8def3;
+    border: 1px solid #cbb8df;
+    cursor: pointer;
+}
+
+#findButton {
+    background-color: #9475b5; 
+    color: white;
+}
+
+.status-available {
+    color: green;
+}
+
+.status-issued {
+    color: #a47b9d;
+}
+
+hr {
+    margin-top: 20px;
+    border: 1px solid #e5dcef;
+}
